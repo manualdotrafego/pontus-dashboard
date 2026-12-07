@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-06T20:17:55Z",
+  "last_updated": "2026-12-07T07:44:50Z",
   "account": {
     "id": "act_1772556290384735",
     "name": "NBP - Gui Pontus",
     "currency": "BRL"
   },
   "date_range": {
-    "since": "2026-11-07",
-    "until": "2026-12-06"
+    "since": "2026-11-08",
+    "until": "2026-12-07"
   },
   "camp_filter": "",
   "summary": {
